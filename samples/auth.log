@@ -1,0 +1,13 @@
+Mar 14 02:11:04 web01 sshd[4100]: Failed password for root from 203.0.113.45 port 51000 ssh2
+Mar 14 02:11:10 web01 sshd[4101]: Failed password for invalid user admin from 203.0.113.45 port 51001 ssh2
+Mar 14 02:11:16 web01 sshd[4102]: Failed password for invalid user oracle from 203.0.113.45 port 51002 ssh2
+Mar 14 02:11:22 web01 sshd[4103]: Failed password for deploy from 203.0.113.45 port 51003 ssh2
+Mar 14 02:11:28 web01 sshd[4104]: Failed password for deploy from 203.0.113.45 port 51004 ssh2
+Mar 14 02:11:34 web01 sshd[4105]: Failed password for deploy from 203.0.113.45 port 51005 ssh2
+Mar 14 02:11:40 web01 sshd[4106]: Failed password for deploy from 203.0.113.45 port 51006 ssh2
+Mar 14 02:11:52 web01 sshd[4120]: Accepted password for deploy from 203.0.113.45 port 51020 ssh2
+Mar 14 08:30:11 web01 sshd[5001]: Failed password for hosam from 192.0.2.10 port 40022 ssh2
+Mar 14 08:30:19 web01 sshd[5001]: Accepted password for hosam from 192.0.2.10 port 40022 ssh2
+Mar 14 02:13:05 web01 sudo: pam_unix(sudo:auth): authentication failure; logname=deploy uid=1001 euid=0 tty=/dev/pts/0 ruser=deploy rhost=  user=deploy
+Mar 14 02:13:14 web01 sudo: pam_unix(sudo:auth): authentication failure; logname=deploy uid=1001 euid=0 tty=/dev/pts/0 ruser=deploy rhost=  user=deploy
+Mar 14 02:13:22 web01 sudo: pam_unix(sudo:auth): authentication failure; logname=deploy uid=1001 euid=0 tty=/dev/pts/0 ruser=deploy rhost=  user=deploy

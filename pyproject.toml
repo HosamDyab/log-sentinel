@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-sentinel"
+description = "Detects attacks in SSH and web server logs, mapped to MITRE ATT&CK"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hosam Dyab" }]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+log-sentinel = "log_sentinel.cli:main"
+
+[tool.setuptools]
+packages = ["log_sentinel"]
+
+[tool.setuptools.dynamic]
+version = { attr = "log_sentinel.__version__" }
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
