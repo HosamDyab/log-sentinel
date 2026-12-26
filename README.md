@@ -1,3 +1,5 @@
+![log-sentinel, by Hosam Dyab](docs/banner.webp)
+
 # log-sentinel
 
 [![CI](https://github.com/HosamDyab/log-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/log-sentinel/actions/workflows/ci.yml)
@@ -70,6 +72,10 @@ Thresholds are options (`--window`, `--ssh-failures`, `--not-found`). `--json` a
 ## Limits
 
 Signatures miss obfuscated payloads and can flag harmless requests, for example a parameter that really contains `;id`. POST bodies are not in access logs, so attacks there stay invisible. Attacks spread over many addresses stay below the per-address thresholds. A 2xx answer means that a request needs a closer look, not that the attack succeeded.
+
+## Tests
+
+![Test run of log-sentinel, shortened](docs/tests.webp)
 
 ## Development
 
