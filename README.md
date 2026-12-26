@@ -4,6 +4,8 @@
 
 Finds attacks in SSH (`auth.log`) and web access logs (nginx, Apache) and maps each alert to MITRE ATT&CK. It is a small triage tool for the question "did someone attack this server, and did it work?". No dependencies.
 
+![log-sentinel running in a terminal](docs/screenshot.webp)
+
 ## Install and run
 
 ```bash
